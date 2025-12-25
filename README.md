@@ -14,5 +14,5 @@ Instalasi
 
 1.Clone Repository
    ```bash
-   git clone [https://github.com/username/repo-name.git](https://github.com/username/repo-name.git)
+   git clone https://github.com/systic26/alarm_bursa.git
    cd repo-name
